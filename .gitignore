@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+myenv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Logs
+*.log
+
+# Build
+build/
+dist/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Model files (optional)
+*.h5
+*.keras
+*.pt
+*.pth
+
+# TensorFlow checkpoints
+checkpoint
+*.index
+*.data-*
+
+# Dataset
+dataset/
+data/
+
+# Environment
+.env
+
+# Cache
+.cache/
